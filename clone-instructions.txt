@@ -1,0 +1,3 @@
+Clone this repository from a terminal with:
+
+git clone https://github.com/sylvestersudi9-sketch/LoveHub.git
